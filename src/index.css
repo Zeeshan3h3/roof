@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F9F9FF;
+  /* surface */
+  color: #2D68C4;
+  /* primary */
+}
+
+/* Custom architectural utilities */
+.glass-nav {
+  background: rgba(249, 249, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.cta-gradient {
+  background: linear-gradient(135deg, #28C940, #1CA530);
+}
+
+.ghost-border {
+  outline: 1px solid rgba(0, 25, 56, 0.15);
+  outline-offset: -1px;
+}
+
+.ghost-border:focus-within {
+  outline: none;
+  border-bottom: 2px solid #2D68C4;
+}
+
+/* Typography styles */
+.display-heading {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #2D68C4;
+}
+.blue-gradient {
+    background: linear-gradient(135deg, #2D68C4, #1F56A7);
+}
